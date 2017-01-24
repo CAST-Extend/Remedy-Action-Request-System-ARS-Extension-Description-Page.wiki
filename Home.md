@@ -132,7 +132,7 @@ At typical source code delivery would look like the following :
 | FilterGuides.def   | 0.3 MB   | Export of Filters definition and Filter to Guide links   |
 | WebService.def   | 0.2 MB   | Export of WebServices definition and code   |
 | ActiveLinkGuides.def   | 0.1 MB   | Export of Active Links definition and Active Links to Guide links   |
-| (...)   | ---   | some additional exports may be required to get full picture (like links)   |
+| (...)   |    | some additional exports may be required to get full picture (like links)   |
 
 ### Pre-processors for UAs/UIs
  

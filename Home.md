@@ -61,7 +61,7 @@ BMC Remedy Action Request System, also known as Remedy, AR System and ARS h
 | Remedy ARS 4.0.x   | not tested   | introduces the object "Guide" (Container)   |
 | Remedy ARS 3.2   | not tested   |
 | All versions < 3.2   | likely not   |
- 
+
 ## 2.3 Recent Implementation
 
 | Date  | CAST version |  Extension version | Key Notes   |

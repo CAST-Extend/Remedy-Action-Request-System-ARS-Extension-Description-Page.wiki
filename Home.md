@@ -62,14 +62,6 @@ BMC Remedy Action Request System, also known as Remedy, AR System and ARS h
 | Remedy ARS 3.2   | not tested   |
 | All versions < 3.2   | likely not   |
 
-## 2.3 Recent Implementation
-
-| Date  | CAST version |  Extension version | Key Notes   |
-| ------------- | ----------------- |  ------------------ | ----------|
-| June 2009   | V6.2x   | V1.0.a   | Alcatel-Lucent (CARES application)   |
-| June 2009   | V6.2x   | V1.1   | Released to AT&T and Pregunta de Venta   |
-| September 2016   | V7.3.x, 8.x   | V1.2   | Current version   |
-
 # 3. Prerequisites and Installation
 
 # 3.1 Prerequisites

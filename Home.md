@@ -196,7 +196,7 @@ Version 2.1 of "Extension - Template description page" is used for this documen
 * Update of LanguagePattern.xml needed to cope with AIP 8.3.6 UA engine requirement related to end of object.
   Table of changes :     
 | Object Type           | Old End regexp                                   |  New End regexp  |
-| --------------------- | ---------------------                            |  ------------------------ |
+| --------------------- | ------------------------------------------------ |  ------------------------ |
 | RemedyForm            | <end><![CDATA[[\r\n][eE][nN][dD]]]></end>        | <end><![CDATA[(?i)^end]]></end>         |
 | RemedyView            | <end><![CDATA[[}][[:blank:]]*[\r\n]+]]></end>    | <end><![CDATA[^[[:blank:]]*[}]]]></end> |
 | RemedyField           | <end><![CDATA[[}][[:blank:]]*[\r\n]+]]></end>    | <end><![CDATA[^[[:blank:]]*[}]]]></end> |

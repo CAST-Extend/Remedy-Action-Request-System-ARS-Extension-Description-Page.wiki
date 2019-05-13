@@ -18,7 +18,7 @@ The table below indicates the current version of the Extension and history of v
 ## 1.2 Use Cases
 
 * Technology: Remedy ARS
-* Techno type: COTS
+* Techno type: COTS****
 * KD: Yes
 * FP count: No
 * Sizing: Yes
@@ -29,38 +29,40 @@ The table below indicates the current version of the Extension and history of v
 ## 2.1 CAST AIP Compatibility
 The following table gives the list of CAST AIP configurations where the Extension has been implemented: 
 
-|CAST AIP Release   | Has previously worked |  In version of Extension |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| 7.3.x Where X>=7.3.6  | Yes   | Current version (V1.2)   |
-| 8.x   | Yes   | Current version (V1.2)   |
-| Quality Rules   | Yes (for MS SQL Server   | Current version (V1.2)   |
+|CAST AIP Release       | Has previously worked |  In version of Extension  |
+| --------------------- | --------------------- |  ------------------------ |
+| 7.3.x Where X>=7.3.6  | Yes   | v1.2.0                                |
+| 8.0.x to **8.2.3**    | Yes   | v1.2.1                                |
+| 8.3.6                 | Yes   | Need to upgrade to v1.2.2 for 8.3.x   |
+
+| Quality Rules   | Yes (for MS SQL Server   | v1.2.x   |
 
 ### BMC Remedy Action Request System, also known as Remedy, AR System and ARS has a long history:
 
 | Remedy ARS Version   | Has previously worked |  Comment   |
 | ------------- | ----------------- |  ------------------ |
-| Remedy 7.5   | not tested   |
-| Remedy 7.0, 7.1   | not tested   |
-| Remedy 6.0 , 6.03   | not tested   |
-| Remedy ARS 5.x   | Yes   | UA developped and tested with V 5.1.2   |
-| Remedy ARS 4.5   | not tested   |
+| Remedy 7.5    | not tested   |  |
+| Remedy 7.0, 7.1   | not tested   |  |
+| Remedy 6.0 , 6.03   | not tested   |  |
+| Remedy ARS 5.x      | Yes   | UA developped and tested with V 5.1.2   |
+| Remedy ARS 4.5   | not tested   |  |
 | Remedy ARS 4.0.x   | not tested   | introduces the object "Guide" (Container)   |
-| Remedy ARS 3.2   | not tested   |
-| All versions < 3.2   | likely not   |
+| Remedy ARS 3.2   | not tested   |  |
+| All versions < 3.2   | likely not   |  |
 
 ## 2.2 Other Technology Compatibility
 BMC Remedy Action Request System, also known as Remedy, AR System and ARS has a long history:
 
 | Remedy ARS Version   | Has previously worked |  Comment |
 | ------------- | ----------------- |  ------------------ | 
-| Remedy 7.5   | not tested   |
-| Remedy 7.0, 7.1   | not tested   |
-| Remedy 6.0 , 6.03   | not tested   |
+| Remedy 7.5   | not tested   |   |
+| Remedy 7.0, 7.1   | not tested   |  |
+| Remedy 6.0 , 6.03   | not tested   |  |
 | Remedy ARS 5.x   | Yes   | UA developped and tested with V 5.1.2   |
-| Remedy ARS 4.5   | not tested   |
+| Remedy ARS 4.5   | not tested   |  |
 | Remedy ARS 4.0.x   | not tested   | introduces the object "Guide" (Container)   |
-| Remedy ARS 3.2   | not tested   |
-| All versions < 3.2   | likely not   |
+| Remedy ARS 3.2   | not tested   |  |
+| All versions < 3.2   | likely not   |  |
 
 # 3. Prerequisites and Installation
 

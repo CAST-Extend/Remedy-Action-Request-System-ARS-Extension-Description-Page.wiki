@@ -193,6 +193,7 @@ Version 2.1 of "Extension - Template description page" is used for this documen
 * Bug fix - TBD
 
 ## Version 1.2.2 Release Notes
-* Update of LanguagePattern.xml needed to cope with AIP 8.3.6 UA engine requirement related to end of object.
-  Table of changes :     
+* Update of LanguagePattern.xml needed to cope with AIP 8.3.6 UA engine requirements related to end of object for the following object types : RemedyForm, RemedyView and RemedyField.     
+As a result of this change, the analysis is more accurate (removing previous warning for not finding end for RemedyForm ) , and quicker (less that 1 hour for a single file, compared multiple hours or days).     
+     
 

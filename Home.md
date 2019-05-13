@@ -34,23 +34,11 @@ The following table gives the list of CAST AIP configurations where the Extensi
 | 7.3.x Where X>=7.3.6  | Yes   | v1.2.0                                |
 | 8.0.x to **8.2.3**    | Yes   | v1.2.1                                |
 | 8.3.6                 | Yes   | Need to upgrade to v1.2.2 for 8.3.x   |
+| Quality Rules         | Yes (for CastStorageService )    | v1.2.x   |
 
-| Quality Rules   | Yes (for MS SQL Server   | v1.2.x   |
 
-### BMC Remedy Action Request System, also known as Remedy, AR System and ARS has a long history:
 
-| Remedy ARS Version   | Has previously worked |  Comment   |
-| ------------- | ----------------- |  ------------------ |
-| Remedy 7.5    | not tested   |  |
-| Remedy 7.0, 7.1   | not tested   |  |
-| Remedy 6.0 , 6.03   | not tested   |  |
-| Remedy ARS 5.x      | Yes   | UA developped and tested with V 5.1.2   |
-| Remedy ARS 4.5   | not tested   |  |
-| Remedy ARS 4.0.x   | not tested   | introduces the object "Guide" (Container)   |
-| Remedy ARS 3.2   | not tested   |  |
-| All versions < 3.2   | likely not   |  |
-
-## 2.2 Other Technology Compatibility
+## 2.2 Other Technology Compatibility    
 BMC Remedy Action Request System, also known as Remedy, AR System and ARS has a long history:
 
 | Remedy ARS Version   | Has previously worked |  Comment |
@@ -120,13 +108,13 @@ The source code for Remedy need to be delivered with the following file extensio
 
 At typical source code delivery would look like the following :
 
-| Sample file received  | Typical size |  Description | 
-| ------------- | ----------------- |  ------------------ | 
-| UpdateServer.def   | 34 MB   | Export of all objects definition and code. Text format   |
-| FilterGuides.def   | 0.3 MB   | Export of Filters definition and Filter to Guide links   |
-| WebService.def   | 0.2 MB   | Export of WebServices definition and code   |
-| ActiveLinkGuides.def   | 0.1 MB   | Export of Active Links definition and Active Links to Guide links   |
-| (...)   |    | some additional exports may be required to get full picture (like links)   |
+| Sample file received  | Typical size      |  Description        | 
+| -------------         | ----------------- |  ------------------ | 
+| UpdateServer.def      | 34 MB    | Export of all objects definition and code. Text format   |
+| FilterGuides.def      | 0.3 MB   | Export of Filters definition and Filter to Guide links   |
+| WebService.def        | 0.2 MB   | Export of WebServices definition and code   |
+| ActiveLinkGuides.def  | 0.1 MB   | Export of Active Links definition and Active Links to Guide links   |
+| (...)                 |          | some additional exports may be required to get full picture (like links)   |
 
 ### Pre-processors for UAs/UIs
  
@@ -195,3 +183,20 @@ The following list indicates all the elements/components of the technical packag
 
 # 8. Version of Documentation Used
 Version 2.1 of "Extension - Template description page" is used for this document.
+
+# 9. Release Notes
+
+## Version 1.2.0 Release Notes
+* Initial publication on CAST Extend
+
+## Version 1.2.1 Release Notes
+* Bug fix - TBD
+
+## Version 1.2.2 Release Notes
+* Update of LanguagePattern.xml needed to cope with AIP 8.3.6 UA engine requirement related to end of object.
+  Table of changes :     
+| Object Type           | Old End regexp                                   |  New End regexp  |
+| --------------------- | ---------------------                            |  ------------------------ |
+| RemedyForm            | <end><![CDATA[[\r\n][eE][nN][dD]]]></end>        | <end><![CDATA[(?i)^end]]></end>         |
+| RemedyView            | <end><![CDATA[[}][[:blank:]]*[\r\n]+]]></end>    | <end><![CDATA[^[[:blank:]]*[}]]]></end> |
+| RemedyField           | <end><![CDATA[[}][[:blank:]]*[\r\n]+]]></end>    | <end><![CDATA[^[[:blank:]]*[}]]]></end> |

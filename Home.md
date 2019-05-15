@@ -33,7 +33,7 @@ The following table gives the list of CAST AIP configurations where the Extensi
 | --------------------- | --------------------- |  ------------------------ |
 | 7.3.x Where X>=7.3.6  | Yes   | v1.2.0                                |
 | 8.0.x to **8.2.3**    | Yes   | v1.2.1                                |
-| 8.3.6                 | Yes   | Need to upgrade to v1.2.2 for 8.3.x   |
+| 8.3.6                 | Yes   | Need to upgrade to v1.2.3 for 8.3.x   |
 | Quality Rules         | Yes (for CastStorageService )    | v1.2.x   |
 
 

@@ -43,7 +43,8 @@ BMC Remedy Action Request System, also known as Remedy, AR System and ARS h
 
 | Remedy ARS Version   | Has previously worked |  Comment |
 | ------------- | ----------------- |  ------------------ | 
-| Remedy 7.5   | not tested   |   |
+| Remedy 7.6.04   | Yes     | Client application regularly analyzed  |
+| Remedy 7.5      | not tested   |   |
 | Remedy 7.0, 7.1   | not tested   |  |
 | Remedy 6.0 , 6.03   | not tested   |  |
 | Remedy ARS 5.x   | Yes   | UA developped and tested with V 5.1.2   |

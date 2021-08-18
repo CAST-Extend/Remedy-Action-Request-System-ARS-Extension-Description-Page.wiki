@@ -204,6 +204,7 @@ As a result of this change, the analysis is more accurate (removing previous war
 
 ## Version 1.2.5 Release Notes
 * Fix several issues in the quality model:    
-** 6 detail procedure having incorrect names in the metric tree, for 6 of the 7 QRs contributing to "Efficiency - SQL and Data Handling Performance")    
-** 1 total procedure having incorrect name for the QR "Remedy: Message postfix (3 char) must match the filter order of the workflow"   
-As a result of the fix, the results of these QRs in Dashboard will be available.   
+   * 6 detail procedure having incorrect names in the metric tree, for 6 of the 7 QRs contributing to "Efficiency - SQL and Data Handling Performance")    
+   * 1 total procedure having incorrect name for the QR "Remedy: Message postfix (3 char) must match the filter order of the workflow"  
+* Fix missing CastMetrics.xml defining the patterns for QRs based on MAv2. This file was missing since first publication of the extension.   
+As a result of these fixes, the results of these QRs will be available in Dashboard.   

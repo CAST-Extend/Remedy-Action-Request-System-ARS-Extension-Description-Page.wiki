@@ -43,15 +43,20 @@ BMC Remedy Action Request System, also known as Remedy, AR System and ARS h
 
 | Remedy ARS Version   | Has previously worked |  Comment |
 | ------------- | ----------------- |  ------------------ | 
-| Remedy 7.6.04   | Yes     | Client application regularly analyzed  |
-| Remedy 7.5      | not tested   |   |
-| Remedy 7.0, 7.1   | not tested   |  |
-| Remedy 6.0 , 6.03   | not tested   |  |
-| Remedy ARS 5.x   | Yes   | UA developped and tested with V 5.1.2   |
-| Remedy ARS 4.5   | not tested   |  |
-| Remedy ARS 4.0.x   | not tested   | introduces the object "Guide" (Container)   |
-| Remedy ARS 3.2   | not tested   |  |
-| All versions < 3.2   | likely not   |  |
+| Remedy ARS 20..02, 20.08            | not tested   |   |
+| Remedy ARS 19.02, 19.08, 19.11      | not tested   |   |
+| Remedy ARS 18.05, 18.08             | not tested   |   |
+| Remedy ARS 9.1                      | not tested   |   |
+| Remedy ARS 8.1                      | not tested   |   |
+| Remedy ARS 7.6.04                   | Yes          | Client application regularly analyzed  |
+| Remedy ARS 7.5                      | not tested   |   |
+| Remedy ARS 7.0, 7.1                 | not tested   |  |
+| Remedy ARS 6.0 , 6.03               | not tested   |  |
+| Remedy ARS 5.x                      | Yes   | UA developped and tested with V 5.1.2   |
+| Remedy ARS 4.5                      | not tested   |  |
+| Remedy ARS 4.0.x                    | not tested   | introduces the object "Guide" (Container)   |
+| Remedy ARS 3.2                      | not tested   |  |
+| All versions < 3.2                  | likely not   |  |
 
 # 3. Prerequisites and Installation
 

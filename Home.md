@@ -166,7 +166,57 @@ The following objects, links will be available in CAST Enlighten/TCC.
 * Refer link from Remedy Guide to Remedy Escalation, Remedy Filter, Remedy Active Link
 
 ## 5.4 Quality Rules
-Available list of rules Remedy Metrics
+### List of quality rules - per technical criteria
+
+| 61006       | Documentation - Style Conformity                                                              | Critical |
+| ------------|:----------------------------------------------------------------------------------------------|:--------:|
+| 2352480     | Remedy: Avoid Workflow with no associated help text                                           | Yes      |
+| 2352482     | Remedy: Avoid Fields in Forms with no associated help text                                    |          |
+
+| 61007       | Documentation - Bad Comments                                                                  | Critical |
+| ------------|:----------------------------------------------------------------------------------------------|:--------:|
+| 2352420     | Remedy: Avoid disabled Workflows                                                              |          |
+| 2352422     | Remedy: Avoid disabled Workflows referenced by a Guide                                        | Yes      |
+
+| 61017       | Documentation - Naming Convention Conformity                                                  | Critical |
+| ------------|:----------------------------------------------------------------------------------------------|:--------:|
+| 2352440     | Remedy: Naming convention on Forms - prefix                                                   |          |
+| 2352442     | Remedy: Naming convention on Char Menus - prefix                                              |          |
+| 2352444     | Remedy: Naming convention on Active Links - prefix                                            |          |
+| 2352446     | Remedy: Naming convention on Filters - prefix                                                 |          |
+| 2352448     | Remedy: Naming convention on Escalations - prefix                                             |          |
+| 2352450     | Remedy: Naming convention on Guides - prefix                                                  |          |
+| 2352452     | Remedy: Naming convention on Distributed Mappings - prefix                                    |          |
+| 2352454     | Remedy: Naming convention on Distributed Pools - prefix                                       |          |
+| 2352456     | Remedy: Avoid Workflow with more than 120 character                                           | Yes      |
+| 2352458     | Remedy: Avoid Form with more than 30 characters                                               | Yes      |
+| 2352460     | Remedy: Message number in Active Link Actions must start with 1                               |          |
+| 2352462     | Remedy: Message number in Filter Actions must start with 2                                    |          |
+| 2352464     | Remedy: Message postfix (3 char) must match the filter order of the workflow                  |          |
+
+| 61019       | Efficiency - SQL and Data Handling Performance                                                | Critical |
+| ------------|:----------------------------------------------------------------------------------------------|:--------:|
+| 2352600     | Remedy: Avoid Workflows with COUNT(*) statement                                               |          |
+| 2352602     | Remedy: Avoid Workflows With Queries using JOINS  on more than 4 Tables                       | Yes      |
+| 2352604     | Remedy: Avoid Workflows With Queries using GROUP BY                                           |          |
+| 2352606     | Remedy: Avoid Workflows with SELECT * statement                                               |          |
+| 2352608     | Remedy: Avoid Workflows with Subqueries                                                       |          |
+| 2352610     | Remedy: Avoid Workflows With Queries using NOT EXISTS                                         |          |
+| 2352612     | Remedy: Avoid Workflows With Queries using UNION ALL                                          |          |
+
+| 61022       | Volume - Number of Components                                                                 | Critical |
+| ------------|:----------------------------------------------------------------------------------------------|:--------:|
+| 2352940     | Remedy: Avoid Workflows with more than X Actions                                              | Yes      |
+| 2352942     | Remedy: Avoid Guides with more than X Filters                                                 | Yes      |
+| 2352944     | Remedy: Avoid Guides with more than X Active Links                                            | Yes      |
+| 2352946     | Remedy: Avoid Forms with more than X Workflows                                                | Yes      |
+| 2352948     | Remedy: Avoid Filters with more than X Actions                                                | Yes      |
+| 2352950     | Remedy: Avoid Active Links with more than X Actions                                           | Yes      |
+| 2352952     | Remedy: Avoid Escalations with more than X Actions                                            | Yes      |
+
+| 61024       | Programming Practices - Structuredness                                                        | Critical |
+| ------------|:----------------------------------------------------------------------------------------------|:--------:|
+| 2352800     | Remedy anti-pattern: Avoid more than X Filters without a Guide for one Form                   | Yes      |
 
 # 6. Known Limitations
 Nothing specific
@@ -186,7 +236,7 @@ The following list indicates all the elements/components of the technical packag
   * All the reserved keywords
   * All types of objects and the patterns used to find these objects in the source code
   * Embedded SQL (if it exists) start and end tags
-  * RemedyInformationTracking.xml: This file is used to reduce the number of incorrect links that may be detected when you run the CAST Universal Analyzer on your newly defined language. i.e. it allows you to refine the link search scope 
+* RemedyInformationTracking.xml: This file is used to reduce the number of incorrect links that may be detected when you run the CAST Universal Analyzer on your newly defined language. i.e. it allows you to refine the link search scope 
 
 # 8. Version of Documentation Used
 Version 2.1 of "Extension - Template description page" is used for this document.

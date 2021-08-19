@@ -214,3 +214,6 @@ As a result of this change, the analysis is more accurate (removing previous war
    * 1 total procedure having incorrect name for the QR "Remedy: Message postfix (3 char) must match the filter order of the workflow"  
 * Fix missing CastMetrics.xml defining the patterns for QRs based on MAv2. This file was missing since first publication of the extension.   
 As a result of these fixes, the results of these QRs will be available in Dashboard.   
+
+## Version 1.2.6 Release Notes
+* Permanent fix for https://jira.castsoftware.com/browse/PSFLDEXT-994 (False+ for QR "Remedy: Avoid Workflow with more than 120 character")   

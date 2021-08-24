@@ -268,3 +268,6 @@ As a result of these fixes, the results of these QRs will be available in Dashbo
 
 ## Version 1.2.6 Release Notes
 * Permanent fix for https://jira.castsoftware.com/browse/PSFLDEXT-994 (False+ for QR "Remedy: Avoid Workflow with more than 120 character")   
+
+## Version 1.2.7 Release Notes
+* Fix for SQL error for detail proc REMEDY_WORKFLOW_BEST003 of QR "Remedy: Message postfix (3 char) must match the filter order of the workflow"  

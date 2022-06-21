@@ -270,4 +270,4 @@ As a result of these fixes, the results of these QRs will be available in Dashbo
 * Permanent fix for https://jira.castsoftware.com/browse/PSFLDEXT-994 (False+ for QR "Remedy: Avoid Workflow with more than 120 character")   
 
 ## Version 1.2.7 Release Notes
-* AIPCORE-3426: Fix for SQL error for detail procedure REMEDY_WORKFLOW_BEST003 of QR "Remedy: Message postfix (3 char) must match the filter order of the workflow"  
+* AIPCORE-3426: Workaround for SQL error for detail procedure REMEDY_WORKFLOW_BEST003 of QR "Remedy: Message postfix (3 char) must match the filter order of the workflow"  : deliver the QR 2352464 as desactivated : the stored procedure won't be called.    
